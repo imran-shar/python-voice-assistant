@@ -1,0 +1,4 @@
+# Optional — only needed for --voice mode. Text/demo mode is stdlib-only.
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+PyAudio>=0.2.14
